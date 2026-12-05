@@ -1,8 +1,8 @@
 import pygame
 from sys import exit
 
-gameWidth = 512
-gameHeight = 512
+gameWidth = 960
+gameHeight = 540
 
 pygame.init()
 window = pygame.display.set_mode((gameWidth, gameHeight))
